@@ -1,0 +1,4 @@
+﻿fraud_detection_autoencoder.py - Python script for AutoEncoder fraud detection model
+creditcard.csv - Kaggle credit card transactions dataset (optional for repo)
+Screenshot-for-assignment.png - Screenshot showing confusion matrix, classification report, and AUC score
+manifest.txt - List of files and descriptions for the project
